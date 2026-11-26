@@ -31,27 +31,52 @@ Help make this megathread better for everyone!
 
 ### Check wallpaper links
 
-Run the external link checker from the repository root:
+Run the external link checker and refresh the README report locally:
 
 ```sh
-python scripts/check_links.py --markdown
+python scripts/check_links.py --status-json docs/link-status.json
+python scripts/sync_link_status.py docs/link-status.json README.md
 ```
 
-The GitHub Actions workflow also checks links on pull requests, pushes to `main`, and every Monday.
+GitHub Actions runs checks on pull requests and pushes to `main`. Every Monday, it refreshes `docs/link-status.json` and this README, commits changes to `main`, and redeploys GitHub Pages.
+To refresh it immediately, open **Actions → Check WallSync links → Run workflow** on the `main` branch.
 
-#### Current status
+<!-- link-status:start -->
+#### Latest check
 
-- **0 confirmed broken links**
-- **Working:** 207
-- **Uncertain:** 8 links may block automated checks or be temporarily unreachable
-  - [CoolWallpapers](https://coolwallpapers.me/) — HTTP 403
-  - [OpenSUSE Wallpapers](https://en.opensuse.org/openSUSE:Wallpapers) — HTTP 403
-  - [Farbenfroh](https://farbenfroh.io/) — HTTP 403
-  - [Manjaro Wallpapers](https://gitlab.manjaro.org/artwork/wallpapers) — HTTP 502
-  - [MyLiveWallpapers](https://mylivewallpapers.com/) — redirect response
-  - [Wallpaper Engine](https://wallpaperengine.space/) — HTTP 429
-  - [WallpaperDen](https://wallpapersden.com/) — HTTP 403
-  - [WallpaperFlare](https://www.wallpaperflare.com/) — HTTP 403
+- Checked: `2026-11-26 21:06:50 UTC`
+- Working: **189**
+- Confirmed broken: **0**
+- Needs manual verification: **26**
+
+Links to check manually (automated checks can be blocked):
+- **CHECK** [https://512pixels.net/projects/default-mac-wallpapers-in-5k/](https://512pixels.net/projects/default-mac-wallpapers-in-5k/) — `TLS/network error` — apple.html
+- **CHECK** [https://alphacoders.com](https://alphacoders.com) — `403` — rec.html
+- **CHECK** [https://applescoop.org/wallpapers/](https://applescoop.org/wallpapers/) — `TLS/network error` — apple.html
+- **CHECK** [https://archimg.cc/](https://archimg.cc/) — `TLS/network error` — minimalist.html
+- **CHECK** [https://coolbackgrounds.io/](https://coolbackgrounds.io/) — `TLS/network error` — scenic.html
+- **CHECK** [https://coolwallpapers.me/](https://coolwallpapers.me/) — `403` — othercontd.html
+- **CHECK** [https://en.opensuse.org/openSUSE:Wallpapers](https://en.opensuse.org/openSUSE:Wallpapers) — `403` — linuxpart2.html
+- **CHECK** [https://farbenfroh.io](https://farbenfroh.io) — `TLS/network error` — converter.html
+- **CHECK** [https://fedoraproject.org/wiki/Wallpapers](https://fedoraproject.org/wiki/Wallpapers) — `TLS/network error` — linuxpart1contd.html
+- **CHECK** [https://fmhy.net/](https://fmhy.net/) — `TLS/network error` — credits.html
+- **CHECK** [https://gitlab.manjaro.org/artwork/wallpapers](https://gitlab.manjaro.org/artwork/wallpapers) — `TLS/network error` — linuxpart1contd.html
+- **CHECK** [https://gruvbox-wallpapers.pages.dev/](https://gruvbox-wallpapers.pages.dev/) — `TLS/network error` — github.html
+- **CHECK** [https://hoyo.global/art-gallery/](https://hoyo.global/art-gallery/) — `TLS/network error` — games.html
+- **CHECK** [https://hoyo.global/art-gallery/official-artwork/#!](https://hoyo.global/art-gallery/official-artwork/#!) — `TLS/network error` — games.html
+- **CHECK** [https://mylivewallpapers.com/](https://mylivewallpapers.com/) — `307` — live.html
+- **CHECK** [https://notneelpatel.xyz/WallpaperThemeConverter/](https://notneelpatel.xyz/WallpaperThemeConverter/) — `TLS/network error` — converter.html
+- **CHECK** [https://overwatch.blizzard.com/en-us/media/](https://overwatch.blizzard.com/en-us/media/) — `TLS/network error` — games.html
+- **CHECK** [https://wallegend.net/en/](https://wallegend.net/en/) — `Timeout` — live.html
+- **CHECK** [https://wallpapercave.com](https://wallpapercave.com) — `DNS error` — rec.html
+- **CHECK** [https://wallpaperengine.space/](https://wallpaperengine.space/) — `429` — live.html
+- **CHECK** [https://wallpapers-clan.com/](https://wallpapers-clan.com/) — `TLS/network error` — minimalist.html, other.html
+- **CHECK** [https://wallpapersden.com/](https://wallpapersden.com/) — `403` — rec.html
+- **CHECK** [https://wallshub.com/](https://wallshub.com/) — `TLS/network error` — live.html
+- **CHECK** [https://we-img-search.ordinall.me/](https://we-img-search.ordinall.me/) — `TLS/network error` — reverse.html
+- **CHECK** [https://www.positrondream.com/](https://www.positrondream.com/) — `TLS/network error` — minimalist.html
+- **CHECK** [https://yandex.com/images](https://yandex.com/images) — `Timeout` — reverse.html
+<!-- link-status:end -->
 
 <hr />
 <p align="center">✨= My Favorite Places</p>

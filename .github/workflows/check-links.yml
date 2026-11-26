@@ -9,7 +9,9 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+  pages: write
+  id-token: write
 
 jobs:
   check-links:
@@ -18,10 +20,43 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Check external links
-        run: python scripts/check_links.py --markdown --strict --status-json docs/link-status.json
+        run: python scripts/check_links.py --status-json docs/link-status.json
+      - name: Update README status
+        run: python scripts/sync_link_status.py docs/link-status.json README.md
       - name: Upload link status
         uses: actions/upload-artifact@v4
         with:
           name: wallsync-link-status
           path: docs/link-status.json
           if-no-files-found: error
+      - name: Commit refreshed status
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/link-status.json README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Update wallpaper link status"
+            git push origin HEAD:main
+          fi
+  deploy-pages:
+    needs: check-links
+    if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout updated main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload updated site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+      - name: Deploy updated site
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -127,14 +127,48 @@
     }
   }
 
+  function applyLinkStatuses() {
+    fetch('link-status.json')
+      .then(response => {
+        if (!response.ok) throw new Error(`Could not load link statuses: ${response.status}`);
+        return response.json();
+      })
+      .then(statusData => {
+        const statuses = statusData.links || {};
+        document.querySelectorAll('a[href]').forEach(link => {
+          let url;
+          try {
+            url = new URL(link.href).href;
+          } catch (error) {
+            return;
+          }
+
+          const status = statuses[url];
+          if (!status || !['broken', 'uncertain'].includes(status.status)) return;
+          if (link.nextElementSibling?.classList.contains('link-status')) return;
+
+          const badge = document.createElement('span');
+          badge.className = `link-status ${status.status}`;
+          badge.title = `Automated check: ${status.detail}`;
+          badge.textContent = status.status === 'broken' ? '!' : '⚠';
+          link.insertAdjacentElement('afterend', badge);
+        });
+      })
+      .catch(error => console.error('Could not apply link statuses:', error));
+  }
+
   window.addEventListener('storage', event => {
     if (event.key === STORAGE_KEY) setWallpaper(event.newValue || 'animenight.jpg', false);
   });
 
   applySavedWallpaper();
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initializeControls);
+    document.addEventListener('DOMContentLoaded', function () {
+      initializeControls();
+      applyLinkStatuses();
+    });
   } else {
     initializeControls();
+    applyLinkStatuses();
   }
 })();

@@ -197,11 +197,34 @@ html, body {
   color: #ffd166;
 }
 
+.link-status.broken {
+  color: #ff7878;
+}
+
 #link-status-summary {
   margin: 8px auto 14px;
   text-align: center;
   font-size: 18px;
   color: rgba(255, 255, 255, 0.85);
+}
+
+.link-status-items {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto 20px;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+  font-size: 17px;
+}
+
+.link-status-items li {
+  margin: 4px 0;
+  overflow-wrap: anywhere;
+}
+
+.link-status-items a {
+  font-size: inherit;
 }
 
 /* Search results styling */
