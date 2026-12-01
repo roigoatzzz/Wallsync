@@ -44,38 +44,45 @@ To refresh it immediately, open **Actions → Check WallSync links → Run workf
 <!-- link-status:start -->
 #### Latest check
 
-- Checked: `2026-11-26 21:06:50 UTC`
-- Working: **189**
+- Checked: `2026-12-01 01:05:33 UTC`
+- Working: **182**
 - Confirmed broken: **0**
-- Needs manual verification: **26**
+- Needs manual verification: **33**
 
 Links to check manually (automated checks can be blocked):
-- **CHECK** [https://512pixels.net/projects/default-mac-wallpapers-in-5k/](https://512pixels.net/projects/default-mac-wallpapers-in-5k/) — `TLS/network error` — apple.html
+- **CHECK** [https://3dfiction.com/](https://3dfiction.com/) — `Timeout` — livecontd.html
 - **CHECK** [https://alphacoders.com](https://alphacoders.com) — `403` — rec.html
-- **CHECK** [https://applescoop.org/wallpapers/](https://applescoop.org/wallpapers/) — `TLS/network error` — apple.html
-- **CHECK** [https://archimg.cc/](https://archimg.cc/) — `TLS/network error` — minimalist.html
-- **CHECK** [https://coolbackgrounds.io/](https://coolbackgrounds.io/) — `TLS/network error` — scenic.html
 - **CHECK** [https://coolwallpapers.me/](https://coolwallpapers.me/) — `403` — othercontd.html
 - **CHECK** [https://en.opensuse.org/openSUSE:Wallpapers](https://en.opensuse.org/openSUSE:Wallpapers) — `403` — linuxpart2.html
-- **CHECK** [https://farbenfroh.io](https://farbenfroh.io) — `TLS/network error` — converter.html
-- **CHECK** [https://fedoraproject.org/wiki/Wallpapers](https://fedoraproject.org/wiki/Wallpapers) — `TLS/network error` — linuxpart1contd.html
-- **CHECK** [https://fmhy.net/](https://fmhy.net/) — `TLS/network error` — credits.html
-- **CHECK** [https://gitlab.manjaro.org/artwork/wallpapers](https://gitlab.manjaro.org/artwork/wallpapers) — `TLS/network error` — linuxpart1contd.html
-- **CHECK** [https://gruvbox-wallpapers.pages.dev/](https://gruvbox-wallpapers.pages.dev/) — `TLS/network error` — github.html
-- **CHECK** [https://hoyo.global/art-gallery/](https://hoyo.global/art-gallery/) — `TLS/network error` — games.html
-- **CHECK** [https://hoyo.global/art-gallery/official-artwork/#!](https://hoyo.global/art-gallery/official-artwork/#!) — `TLS/network error` — games.html
+- **CHECK** [https://farbenfroh.io](https://farbenfroh.io) — `403` — converter.html
+- **CHECK** [https://gitlab.manjaro.org/artwork/wallpapers](https://gitlab.manjaro.org/artwork/wallpapers) — `502` — linuxpart1contd.html
+- **CHECK** [https://linktr.ee/svrbrndmg](https://linktr.ee/svrbrndmg) — `403` — credits.html
 - **CHECK** [https://mylivewallpapers.com/](https://mylivewallpapers.com/) — `307` — live.html
-- **CHECK** [https://notneelpatel.xyz/WallpaperThemeConverter/](https://notneelpatel.xyz/WallpaperThemeConverter/) — `TLS/network error` — converter.html
-- **CHECK** [https://overwatch.blizzard.com/en-us/media/](https://overwatch.blizzard.com/en-us/media/) — `TLS/network error` — games.html
-- **CHECK** [https://wallegend.net/en/](https://wallegend.net/en/) — `Timeout` — live.html
-- **CHECK** [https://wallpapercave.com](https://wallpapercave.com) — `DNS error` — rec.html
+- **CHECK** [https://rare-gallery.com/](https://rare-gallery.com/) — `403` — collections.html
+- **CHECK** [https://tineye.com](https://tineye.com) — `403` — reverse.html
+- **CHECK** [https://wallpapercrafter.com/](https://wallpapercrafter.com/) — `403` — othercontd.html
 - **CHECK** [https://wallpaperengine.space/](https://wallpaperengine.space/) — `429` — live.html
-- **CHECK** [https://wallpapers-clan.com/](https://wallpapers-clan.com/) — `TLS/network error` — minimalist.html, other.html
 - **CHECK** [https://wallpapersden.com/](https://wallpapersden.com/) — `403` — rec.html
-- **CHECK** [https://wallshub.com/](https://wallshub.com/) — `TLS/network error` — live.html
-- **CHECK** [https://we-img-search.ordinall.me/](https://we-img-search.ordinall.me/) — `TLS/network error` — reverse.html
-- **CHECK** [https://www.positrondream.com/](https://www.positrondream.com/) — `TLS/network error` — minimalist.html
-- **CHECK** [https://yandex.com/images](https://yandex.com/images) — `Timeout` — reverse.html
+- **CHECK** [https://wallsflow.com/](https://wallsflow.com/) — `403` — live.html
+- **CHECK** [https://we-img-search.ordinall.me/](https://we-img-search.ordinall.me/) — `Timeout` — reverse.html
+- **CHECK** [https://windowswallpaper.miraheze.org/wiki/Main_Page](https://windowswallpaper.miraheze.org/wiki/Main_Page) — `403` — windows.html
+- **CHECK** [https://www.deviantart.com/windowsaesthetics/gallery](https://www.deviantart.com/windowsaesthetics/gallery) — `403` — windows.html
+- **CHECK** [https://www.reddit.com/r/Amoledbackgrounds](https://www.reddit.com/r/Amoledbackgrounds) — `403` — reddit.html
+- **CHECK** [https://www.reddit.com/r/AnimeWallpapersSFW/](https://www.reddit.com/r/AnimeWallpapersSFW/) — `403` — redditcontd.html
+- **CHECK** [https://www.reddit.com/r/LivingBackgrounds/](https://www.reddit.com/r/LivingBackgrounds/) — `403` — reddit.html
+- **CHECK** [https://www.reddit.com/r/MobileWallpaper/](https://www.reddit.com/r/MobileWallpaper/) — `403` — reddit.html
+- **CHECK** [https://www.reddit.com/r/MultiWall](https://www.reddit.com/r/MultiWall) — `403` — reddit.html
+- **CHECK** [https://www.reddit.com/r/WallSyncHub/](https://www.reddit.com/r/WallSyncHub/) — `403` — index.html
+- **CHECK** [https://www.reddit.com/r/WallpaperDump](https://www.reddit.com/r/WallpaperDump) — `403` — reddit.html
+- **CHECK** [https://www.reddit.com/r/WallpaperRequests/](https://www.reddit.com/r/WallpaperRequests/) — `403` — reddit.html
+- **CHECK** [https://www.reddit.com/r/WidescreenWallpapers](https://www.reddit.com/r/WidescreenWallpapers) — `403` — redditcontd.html
+- **CHECK** [https://www.reddit.com/r/animewallpaper/](https://www.reddit.com/r/animewallpaper/) — `403` — redditcontd.html
+- **CHECK** [https://www.reddit.com/r/iWallpaper/](https://www.reddit.com/r/iWallpaper/) — `403` — reddit.html
+- **CHECK** [https://www.reddit.com/r/iphonewallpapers/](https://www.reddit.com/r/iphonewallpapers/) — `403` — reddit.html
+- **CHECK** [https://www.reddit.com/r/phonewallpapers/](https://www.reddit.com/r/phonewallpapers/) — `403` — reddit.html
+- **CHECK** [https://www.reddit.com/r/wallpaper](https://www.reddit.com/r/wallpaper) — `403` — reddit.html
+- **CHECK** [https://www.reddit.com/r/wallpapers](https://www.reddit.com/r/wallpapers) — `403` — reddit.html
+- **CHECK** [https://www.solidbackgrounds.com](https://www.solidbackgrounds.com) — `Timeout` — rec.html
 <!-- link-status:end -->
 
 <hr />
