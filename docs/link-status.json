@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-01T01:05:33.818174+00:00",
+  "checked_at": "2026-12-08T01:17:41.840838+00:00",
   "summary": {
-    "working": 182,
+    "working": 181,
     "broken": 0,
-    "uncertain": 33
+    "uncertain": 34
   },
   "links": {
     "https://512pixels.net/projects/default-mac-wallpapers-in-5k/": {
@@ -20,6 +20,27 @@
         "anime.html"
       ]
     },
+    "https://basicappleguy.com/basicappleblog/category/Wallpaper": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "apple.html"
+      ]
+    },
+    "https://anime-pictures.net": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "anime.html"
+      ]
+    },
+    "https://applewalls.com/": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "apple.html"
+      ]
+    },
     "https://haowallpaper.com": {
       "status": "working",
       "detail": "200",
@@ -34,7 +55,7 @@
         "apple.html"
       ]
     },
-    "https://basicappleguy.com/basicappleblog/category/Wallpaper": {
+    "https://www.raycast.com/wallpapers": {
       "status": "working",
       "detail": "206",
       "pages": [
@@ -48,14 +69,7 @@
         "collections.html"
       ]
     },
-    "https://www.raycast.com/wallpapers": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "apple.html"
-      ]
-    },
-    "https://anime-pictures.net": {
+    "https://wallpaperwaifu.com": {
       "status": "working",
       "detail": "200",
       "pages": [
@@ -69,18 +83,11 @@
         "collections.html"
       ]
     },
-    "https://applewalls.com/": {
+    "https://mega.nz/folder/9Z1lFRCa#D-R2BS0CfU1uPCGlEWLVkA": {
       "status": "working",
       "detail": "200",
       "pages": [
         "apple.html"
-      ]
-    },
-    "https://wallpaperwaifu.com": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "anime.html"
       ]
     },
     "https://wallpaper.castorisdead.xyz/": {
@@ -88,6 +95,48 @@
       "detail": "206",
       "pages": [
         "collections.html"
+      ]
+    },
+    "https://goo.gl/photos/HjY1hmo6p3jfFz8a7": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "apple.html"
+      ]
+    },
+    "https://gitlab.com/dwt1/wallpapers": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "collections.html"
+      ]
+    },
+    "https://ziap.github.io/repalette": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "converter.html"
+      ]
+    },
+    "https://drive.google.com/drive/folders/1a4Hbz7Bn-ubmITJkqrwNTWW8zQNr1mwZ": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "collections.html"
+      ]
+    },
+    "https://drive.google.com/drive/folders/0B-9Li62rpt59dXYtNmhVRFRnaXc?resourcekey=0-_YwGtwDOc3jMCaP5grgS9w&usp=drive_link": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "collections.html"
+      ]
+    },
+    "https://notneelpatel.xyz/WallpaperThemeConverter/": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "converter.html"
       ]
     },
     "https://www.ghibli.jp/info/013772": {
@@ -104,48 +153,6 @@
         "collections.html"
       ]
     },
-    "https://drive.google.com/drive/folders/1a4Hbz7Bn-ubmITJkqrwNTWW8zQNr1mwZ": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "collections.html"
-      ]
-    },
-    "https://mega.nz/folder/9Z1lFRCa#D-R2BS0CfU1uPCGlEWLVkA": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "apple.html"
-      ]
-    },
-    "https://drive.google.com/drive/folders/0B-9Li62rpt59dXYtNmhVRFRnaXc?resourcekey=0-_YwGtwDOc3jMCaP5grgS9w&usp=drive_link": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "collections.html"
-      ]
-    },
-    "https://gitlab.com/dwt1/wallpapers": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "collections.html"
-      ]
-    },
-    "https://ziap.github.io/repalette": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "converter.html"
-      ]
-    },
-    "https://notneelpatel.xyz/WallpaperThemeConverter/": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "converter.html"
-      ]
-    },
     "https://palettum.com/": {
       "status": "working",
       "detail": "206",
@@ -153,11 +160,11 @@
         "converter.html"
       ]
     },
-    "https://goo.gl/photos/HjY1hmo6p3jfFz8a7": {
+    "https://wallpaperxyz.com/": {
       "status": "working",
       "detail": "200",
       "pages": [
-        "apple.html"
+        "collections.html"
       ]
     },
     "https://fmhy.net/": {
@@ -167,6 +174,27 @@
         "credits.html"
       ]
     },
+    "https://wallrice.xyz": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "converter.html"
+      ]
+    },
+    "https://github.com/roigoatzzz": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "credits.html"
+      ]
+    },
+    "https://lolwallpapers.net/": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "games.html"
+      ]
+    },
     "https://www.minecraft.net/en-us/collectibles?tabs=%7B%22tab%22%3A0%7D": {
       "status": "working",
       "detail": "200",
@@ -174,7 +202,14 @@
         "games.html"
       ]
     },
-    "https://github.com/roigoatzzz": {
+    "https://playvalorant.com/en-us/media/": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "games.html"
+      ]
+    },
+    "https://www.flaticon.com/free-icons/rocky-mountains": {
       "status": "working",
       "detail": "206",
       "pages": [
@@ -186,34 +221,6 @@
       "detail": "200",
       "pages": [
         "collections.html"
-      ]
-    },
-    "https://playvalorant.com/en-us/media/": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "games.html"
-      ]
-    },
-    "https://lolwallpapers.net/": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "games.html"
-      ]
-    },
-    "https://wallrice.xyz": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "converter.html"
-      ]
-    },
-    "https://www.flaticon.com/free-icons/rocky-mountains": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "credits.html"
       ]
     },
     "https://www.hoyolab.com/topicDetail/147423": {
@@ -230,9 +237,9 @@
         "games.html"
       ]
     },
-    "https://drive.google.com/drive/folders/10ulrhy1E74FGjoGuiF1YX1n9mOwoyfSy": {
+    "https://www.hoyolab.com/article/31953796": {
       "status": "working",
-      "detail": "200",
+      "detail": "206",
       "pages": [
         "games.html"
       ]
@@ -244,20 +251,6 @@
         "games.html"
       ]
     },
-    "https://wallpaperxyz.com/": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "collections.html"
-      ]
-    },
-    "https://www.hoyolab.com/article/31953796": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "games.html"
-      ]
-    },
     "https://press.cdprojektred.com/en#media": {
       "status": "working",
       "detail": "200",
@@ -265,35 +258,7 @@
         "games.html"
       ]
     },
-    "https://hoyo.global/art-gallery/official-artwork/#!": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "games.html"
-      ]
-    },
-    "https://hoyo.global/art-gallery/": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "games.html"
-      ]
-    },
-    "https://fantasyanime.com/": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "games.html"
-      ]
-    },
-    "https://gruvbox-wallpapers.pages.dev/": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "github.html"
-      ]
-    },
-    "https://www.cyberpunk.net/ca/en/cyberpunk-2077#media": {
+    "https://overwatch.blizzard.com/en-us/media/": {
       "status": "working",
       "detail": "200",
       "pages": [
@@ -307,7 +272,35 @@
         "games.html"
       ]
     },
-    "https://overwatch.blizzard.com/en-us/media/": {
+    "https://fantasyanime.com/": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "games.html"
+      ]
+    },
+    "https://www.cyberpunk.net/ca/en/cyberpunk-2077#media": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "games.html"
+      ]
+    },
+    "https://www.razer.com/wallpapers": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "games.html"
+      ]
+    },
+    "https://gruvbox-wallpapers.pages.dev/": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "github.html"
+      ]
+    },
+    "https://drive.google.com/drive/folders/10ulrhy1E74FGjoGuiF1YX1n9mOwoyfSy": {
       "status": "working",
       "detail": "200",
       "pages": [
@@ -328,27 +321,6 @@
         "github.html"
       ]
     },
-    "https://github.com/helpotters/dracula-wallpapers": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "github.html"
-      ]
-    },
-    "https://www.razer.com/wallpapers": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "games.html"
-      ]
-    },
-    "https://github.com/ashish0kumar/windots/tree/main/walls": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "github.html"
-      ]
-    },
     "https://github.com/dxnst/nord-backgrounds": {
       "status": "working",
       "detail": "206",
@@ -356,7 +328,7 @@
         "github.html"
       ]
     },
-    "https://github.com/orangci/walls-catppuccin-mocha": {
+    "https://github.com/helpotters/dracula-wallpapers": {
       "status": "working",
       "detail": "206",
       "pages": [
@@ -370,21 +342,7 @@
         "github.html"
       ]
     },
-    "https://github.com/tokyo-night/wallpapers": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "github.html"
-      ]
-    },
-    "https://github.com/vyrx-dev/Wallpapers/": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "github.html"
-      ]
-    },
-    "https://github.com/SleepyCatHey/CozyPixels": {
+    "https://github.com/ashish0kumar/windots/tree/main/walls": {
       "status": "working",
       "detail": "206",
       "pages": [
@@ -392,6 +350,20 @@
       ]
     },
     "https://github.com/Narmis-E/onedark-wallpapers": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "github.html"
+      ]
+    },
+    "https://github.com/tokyo-night/wallpapers": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "github.html"
+      ]
+    },
+    "https://github.com/orangci/walls-catppuccin-mocha": {
       "status": "working",
       "detail": "206",
       "pages": [
@@ -412,7 +384,21 @@
         "github.html"
       ]
     },
-    "https://github.com/Schneegans/ai-wallpapers": {
+    "https://github.com/SleepyCatHey/CozyPixels": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "github.html"
+      ]
+    },
+    "https://github.com/vyrx-dev/Wallpapers/": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "github.html"
+      ]
+    },
+    "https://github.com/JoydeepMallick/Wallpapers": {
       "status": "working",
       "detail": "206",
       "pages": [
@@ -426,11 +412,11 @@
         "index.html"
       ]
     },
-    "https://github.com/LinuxKits/Distro-wallpapers": {
+    "https://github.com/Schneegans/ai-wallpapers": {
       "status": "working",
       "detail": "206",
       "pages": [
-        "linuxpart1.html"
+        "github.html"
       ]
     },
     "https://github.com/dpejoh/awesome-wallpapers": {
@@ -440,14 +426,7 @@
         "linuxpart1.html"
       ]
     },
-    "https://github.com/JoydeepMallick/Wallpapers": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "github.html"
-      ]
-    },
-    "https://github.com/dpejoh/phone-wallpapers": {
+    "https://github.com/LinuxKits/Distro-wallpapers": {
       "status": "working",
       "detail": "206",
       "pages": [
@@ -461,7 +440,7 @@
         "linuxpart1.html"
       ]
     },
-    "https://github.com/CachyOS/cachyos-wallpapers": {
+    "https://github.com/dpejoh/phone-wallpapers": {
       "status": "working",
       "detail": "206",
       "pages": [
@@ -475,14 +454,7 @@
         "linuxpart1.html"
       ]
     },
-    "https://github.com/pop-os/cosmic-wallpapers/tree/master/original": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "linuxpart1.html"
-      ]
-    },
-    "https://github.com/elementary/wallpapers/tree/main/backgrounds": {
+    "https://github.com/CachyOS/cachyos-wallpapers": {
       "status": "working",
       "detail": "206",
       "pages": [
@@ -490,6 +462,27 @@
       ]
     },
     "https://github.com/connorslade/ArchPapers": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "linuxpart1.html"
+      ]
+    },
+    "https://github.com/pop-os/cosmic-wallpapers/tree/master/original": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "linuxpart1.html"
+      ]
+    },
+    "https://github.com/linuxdeepin/deepin-wallpapers": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "linuxpart1.html"
+      ]
+    },
+    "https://github.com/elementary/wallpapers/tree/main/backgrounds": {
       "status": "working",
       "detail": "206",
       "pages": [
@@ -510,28 +503,28 @@
         "linuxpart1contd.html"
       ]
     },
-    "https://github.com/linuxdeepin/deepin-wallpapers": {
+    "https://fedoraproject.org/wiki/Wallpapers": {
       "status": "working",
       "detail": "206",
+      "pages": [
+        "linuxpart1contd.html"
+      ]
+    },
+    "https://github.com/UncleSpellbinder/EndeavourOS-HD-Wallpaper": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "linuxpart1contd.html"
+      ]
+    },
+    "https://archlinux.org/packages/extra/any/archlinux-wallpaper/": {
+      "status": "working",
+      "detail": "200",
       "pages": [
         "linuxpart1.html"
       ]
     },
-    "https://github.com/EndeavourOS-Community-Editions/Community-wallpapers": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "linuxpart1contd.html"
-      ]
-    },
-    "https://github.com/rt2yrru/linux_mint_wallpaper": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "linuxpart1contd.html"
-      ]
-    },
-    "https://github.com/lumina-desktop/lumina-themes": {
+    "https://github.com/KDE/plasma-workspace-wallpapers": {
       "status": "working",
       "detail": "206",
       "pages": [
@@ -545,14 +538,14 @@
         "linuxpart1contd.html"
       ]
     },
-    "https://archlinux.org/packages/extra/any/archlinux-wallpaper/": {
+    "https://github.com/rt2yrru/linux_mint_wallpaper": {
       "status": "working",
-      "detail": "200",
+      "detail": "206",
       "pages": [
-        "linuxpart1.html"
+        "linuxpart1contd.html"
       ]
     },
-    "https://github.com/UncleSpellbinder/EndeavourOS-HD-Wallpaper": {
+    "https://github.com/EndeavourOS-Community-Editions/Community-wallpapers": {
       "status": "working",
       "detail": "206",
       "pages": [
@@ -566,18 +559,11 @@
         "linuxpart1contd.html"
       ]
     },
-    "https://github.com/KDE/plasma-workspace-wallpapers": {
+    "https://github.com/lumina-desktop/lumina-themes": {
       "status": "working",
       "detail": "206",
       "pages": [
         "linuxpart1contd.html"
-      ]
-    },
-    "https://github.com/NixOS/nixos-artwork/tree/master/wallpapers": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "linuxpart2.html"
       ]
     },
     "https://github.com/MX-Linux/mx21-artwork/tree/main/backgrounds": {
@@ -587,7 +573,7 @@
         "linuxpart2.html"
       ]
     },
-    "https://github.com/pop-os/wallpapers/tree/master/original": {
+    "https://github.com/NixOS/nixos-artwork/tree/master/wallpapers": {
       "status": "working",
       "detail": "206",
       "pages": [
@@ -608,28 +594,14 @@
         "linuxpart2.html"
       ]
     },
+    "https://github.com/pop-os/wallpapers/tree/master/original": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "linuxpart2.html"
+      ]
+    },
     "https://github.com/rocky-linux/branding/tree/main/wallpapers": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "linuxpart2.html"
-      ]
-    },
-    "https://drive.google.com/drive/folders/1dKGvGgFp4ymGNBPU6LRScfBm4KuwIn2c": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "linuxpart2.html"
-      ]
-    },
-    "https://github.com/tuxedocomputers/wallpapers": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "linuxpart2.html"
-      ]
-    },
-    "https://github.com/UbuntuBudgie/budgie-wallpapers": {
       "status": "working",
       "detail": "206",
       "pages": [
@@ -650,6 +622,34 @@
         "linuxpart2.html"
       ]
     },
+    "https://github.com/tuxedocomputers/wallpapers": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "linuxpart2.html"
+      ]
+    },
+    "https://github.com/UbuntuBudgie/budgie-wallpapers": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "linuxpart2.html"
+      ]
+    },
+    "https://drive.google.com/drive/folders/1dKGvGgFp4ymGNBPU6LRScfBm4KuwIn2c": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "linuxpart2.html"
+      ]
+    },
+    "https://www.mediafire.com/folder/0zfw0ds7s38xz/zorin-mountain": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "linuxpart2contd.html"
+      ]
+    },
     "https://github.com/Vanilla-OS/vanilla-backgrounds/tree/main/backgrounds": {
       "status": "working",
       "detail": "206",
@@ -657,11 +657,18 @@
         "linuxpart2contd.html"
       ]
     },
-    "https://github.com/ubuntucinnamon/ubuntucinnamon-wallpapers/tree/master/usr/share/backgrounds/ubuntucinnamon": {
+    "https://hoyo.global/art-gallery/": {
       "status": "working",
-      "detail": "206",
+      "detail": "200",
       "pages": [
-        "linuxpart2contd.html"
+        "games.html"
+      ]
+    },
+    "https://hoyo.global/art-gallery/official-artwork/#!": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "games.html"
       ]
     },
     "https://motionbgs.com/": {
@@ -671,9 +678,9 @@
         "live.html"
       ]
     },
-    "https://www.mediafire.com/folder/0zfw0ds7s38xz/zorin-mountain": {
+    "https://github.com/ubuntucinnamon/ubuntucinnamon-wallpapers/tree/master/usr/share/backgrounds/ubuntucinnamon": {
       "status": "working",
-      "detail": "200",
+      "detail": "206",
       "pages": [
         "linuxpart2contd.html"
       ]
@@ -692,18 +699,11 @@
         "live.html"
       ]
     },
-    "https://www.youtube.com/@Pixground/videos": {
+    "https://github.com/oSoWoSo/Void-Wallpapers/tree/main/assets/walls": {
       "status": "working",
-      "detail": "200",
+      "detail": "206",
       "pages": [
-        "livecontd.html"
-      ]
-    },
-    "https://moewalls.com/": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "live.html"
+        "linuxpart2contd.html"
       ]
     },
     "https://www.desktophut.com/": {
@@ -720,11 +720,32 @@
         "livecontd.html"
       ]
     },
+    "https://www.youtube.com/@Pixground/videos": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "livecontd.html"
+      ]
+    },
     "https://www.youtube.com/@4KLiveWallpapers/videos": {
       "status": "working",
       "detail": "200",
       "pages": [
         "livecontd.html"
+      ]
+    },
+    "https://en.opensuse.org/openSUSE:Wallpapers": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "linuxpart2.html"
+      ]
+    },
+    "https://wallshub.com/": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "live.html"
       ]
     },
     "https://www.youtube.com/@EronflyArt/videos": {
@@ -734,14 +755,7 @@
         "livecontd.html"
       ]
     },
-    "https://github.com/oSoWoSo/Void-Wallpapers/tree/main/assets/walls": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "linuxpart2contd.html"
-      ]
-    },
-    "https://wallshub.com/": {
+    "https://moewalls.com/": {
       "status": "working",
       "detail": "200",
       "pages": [
@@ -769,40 +783,11 @@
         "live.html"
       ]
     },
-    "https://simpledesktops.com/": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "minimalist.html"
-      ]
-    },
-    "https://wallpapers-clan.com/": {
+    "https://www.positrondream.com/": {
       "status": "working",
       "detail": "206",
       "pages": [
-        "minimalist.html",
-        "other.html"
-      ]
-    },
-    "https://wallpaperswide.com/": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "multimonitor.html"
-      ]
-    },
-    "https://www.bitday.me/download/index.html": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
         "minimalist.html"
-      ]
-    },
-    "https://gitlab.xfce.org/xfce/xfdesktop/-/tree/master/backgrounds": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "linuxpart2contd.html"
       ]
     },
     "https://www.setaswall.com/": {
@@ -812,28 +797,28 @@
         "minimalist.html"
       ]
     },
-    "https://www.positrondream.com/": {
+    "https://3dfiction.com/": {
       "status": "working",
       "detail": "206",
       "pages": [
-        "minimalist.html"
+        "livecontd.html"
+      ]
+    },
+    "https://wallpaperswide.com/": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "multimonitor.html"
+      ]
+    },
+    "https://gitlab.xfce.org/xfce/xfdesktop/-/tree/master/backgrounds": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "linuxpart2contd.html"
       ]
     },
     "https://www.uhdpaper.com/": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "other.html"
-      ]
-    },
-    "https://www.wallpaper.cam/": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "other.html"
-      ]
-    },
-    "https://hdqwalls.com/": {
       "status": "working",
       "detail": "200",
       "pages": [
@@ -847,18 +832,11 @@
         "multimonitor.html"
       ]
     },
-    "https://4kwallpapers.com/": {
+    "https://www.bitday.me/download/index.html": {
       "status": "working",
       "detail": "200",
       "pages": [
-        "other.html"
-      ]
-    },
-    "https://www.wallpaperflare.com/": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "other.html"
+        "minimalist.html"
       ]
     },
     "https://www.dualmonitorbackgrounds.com/": {
@@ -868,10 +846,39 @@
         "multimonitor.html"
       ]
     },
+    "https://ultrawidewallpapers.net/": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "multimonitor.html"
+      ]
+    },
+    "https://www.wallpaper.cam/": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "other.html"
+      ]
+    },
     "https://backiee.com/": {
       "status": "working",
       "detail": "200",
       "pages": [
+        "other.html"
+      ]
+    },
+    "https://4kwallpapers.com/": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "other.html"
+      ]
+    },
+    "https://wallpapers-clan.com/": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "minimalist.html",
         "other.html"
       ]
     },
@@ -882,13 +889,6 @@
         "other.html"
       ]
     },
-    "https://ultrawidewallpapers.net/": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "multimonitor.html"
-      ]
-    },
     "https://wallpapergod.com/": {
       "status": "working",
       "detail": "200",
@@ -896,14 +896,14 @@
         "othercontd.html"
       ]
     },
-    "https://wallpapersok.com/": {
+    "https://www.pixground.com/": {
       "status": "working",
       "detail": "200",
       "pages": [
         "othercontd.html"
       ]
     },
-    "https://www.pixground.com/": {
+    "https://wallpapersok.com/": {
       "status": "working",
       "detail": "200",
       "pages": [
@@ -924,9 +924,9 @@
         "other.html"
       ]
     },
-    "https://github.com/eramdam/WallbaseDirectDownloader": {
+    "https://xmple.com": {
       "status": "working",
-      "detail": "206",
+      "detail": "200",
       "pages": [
         "rec.html"
       ]
@@ -938,16 +938,9 @@
         "othercontd.html"
       ]
     },
-    "https://xmple.com": {
+    "https://github.com/eramdam/WallbaseDirectDownloader": {
       "status": "working",
-      "detail": "200",
-      "pages": [
-        "rec.html"
-      ]
-    },
-    "https://www.wallwidgy.app/": {
-      "status": "working",
-      "detail": "200",
+      "detail": "206",
       "pages": [
         "rec.html"
       ]
@@ -959,7 +952,7 @@
         "othercontd.html"
       ]
     },
-    "https://wallpapercave.com": {
+    "https://www.solidbackgrounds.com": {
       "status": "working",
       "detail": "200",
       "pages": [
@@ -973,11 +966,11 @@
         "rec.html"
       ]
     },
-    "https://wallpapersbyrequest.blogspot.com/": {
+    "https://wallscloud.net/en": {
       "status": "working",
       "detail": "200",
       "pages": [
-        "reddit.html"
+        "other.html"
       ]
     },
     "https://wallpaperscraft.com": {
@@ -1008,6 +1001,20 @@
         "reverse.html"
       ]
     },
+    "https://www.wallwidgy.app/": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "rec.html"
+      ]
+    },
+    "https://coolbackgrounds.io/": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "scenic.html"
+      ]
+    },
     "https://github.com/dessant/search-by-image": {
       "status": "working",
       "detail": "206",
@@ -1022,49 +1029,14 @@
         "scenic.html"
       ]
     },
-    "https://wallscloud.net/en": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "other.html"
-      ]
-    },
-    "https://colorkit.co/solid-color-wallpapers/": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "small.html"
-      ]
-    },
-    "https://coolbackgrounds.io/": {
+    "https://github.com/LagrangianLad/arch-minimal-wallpapers": {
       "status": "working",
       "detail": "206",
       "pages": [
-        "scenic.html"
-      ]
-    },
-    "https://phwalls.com/": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "rec.html"
-      ]
-    },
-    "https://yandex.com/images": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "reverse.html"
+        "small.html"
       ]
     },
     "https://github.com/visika/solarized-wallpapers": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "small.html"
-      ]
-    },
-    "https://github.com/LagrangianLad/arch-minimal-wallpapers": {
       "status": "working",
       "detail": "206",
       "pages": [
@@ -1078,6 +1050,13 @@
         "small.html"
       ]
     },
+    "https://github.com/UncleSpellbinder/Debian-HD-Wallpaper": {
+      "status": "working",
+      "detail": "206",
+      "pages": [
+        "small.html"
+      ]
+    },
     "https://chromecastbg.alexmeub.com/": {
       "status": "working",
       "detail": "206",
@@ -1085,11 +1064,11 @@
         "specific.html"
       ]
     },
-    "https://github.com/UncleSpellbinder/Debian-HD-Wallpaper": {
+    "https://yandex.com/images": {
       "status": "working",
-      "detail": "206",
+      "detail": "200",
       "pages": [
-        "small.html"
+        "reverse.html"
       ]
     },
     "https://www.xbox.com/en-us/wallpapers/": {
@@ -1113,20 +1092,6 @@
         "small.html"
       ]
     },
-    "https://t.me/catppuccinwallpapers": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "telegram.html"
-      ]
-    },
-    "https://archive.org/details/SDDesktopWallpaper": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "specific.html"
-      ]
-    },
     "https://www.playstation.com/en-us/wallpapers/": {
       "status": "working",
       "detail": "200",
@@ -1134,7 +1099,14 @@
         "specific.html"
       ]
     },
-    "https://t.me/s/bestwallpapes": {
+    "https://colorkit.co/solid-color-wallpapers/": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "small.html"
+      ]
+    },
+    "https://t.me/catppuccinwallpapers": {
       "status": "working",
       "detail": "200",
       "pages": [
@@ -1148,11 +1120,32 @@
         "telegram.html"
       ]
     },
+    "https://archive.org/details/SDDesktopWallpaper": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "specific.html"
+      ]
+    },
+    "https://t.me/s/bestwallpapes": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "telegram.html"
+      ]
+    },
     "https://t.me/wpr_13": {
       "status": "working",
       "detail": "200",
       "pages": [
         "telegram.html"
+      ]
+    },
+    "https://phwalls.com/": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "rec.html"
       ]
     },
     "https://t.me/amoledwallpapers": {
@@ -1176,14 +1169,14 @@
         "telegram.html"
       ]
     },
-    "https://t.me/G_Walls": {
+    "https://t.me/dropmywall": {
       "status": "working",
       "detail": "200",
       "pages": [
         "telegram.html"
       ]
     },
-    "https://t.me/dropmywall": {
+    "https://t.me/G_Walls": {
       "status": "working",
       "detail": "200",
       "pages": [
@@ -1197,14 +1190,14 @@
         "telegram.html"
       ]
     },
-    "https://t.me/New_4K_Wallpapers": {
+    "https://t.me/wall69papers": {
       "status": "working",
       "detail": "200",
       "pages": [
         "telegram.html"
       ]
     },
-    "https://t.me/wall69papers": {
+    "https://t.me/New_4K_Wallpapers": {
       "status": "working",
       "detail": "200",
       "pages": [
@@ -1216,13 +1209,6 @@
       "detail": "200",
       "pages": [
         "telegram.html"
-      ]
-    },
-    "https://drive.google.com/drive/u/0/folders/1-80cROdVY-GSwu9fGnJJyglcERKyJ-gP": {
-      "status": "working",
-      "detail": "200",
-      "pages": [
-        "windows.html"
       ]
     },
     "https://t.me/desktopwallpapers": {
@@ -1239,7 +1225,7 @@
         "windows.html"
       ]
     },
-    "https://bingwallpaper.anerg.com/": {
+    "https://windows10spotlight.com/": {
       "status": "working",
       "detail": "200",
       "pages": [
@@ -1260,6 +1246,20 @@
         "windows.html"
       ]
     },
+    "https://bingwallpaper.anerg.com/": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "windows.html"
+      ]
+    },
+    "https://drive.google.com/drive/u/0/folders/1-80cROdVY-GSwu9fGnJJyglcERKyJ-gP": {
+      "status": "working",
+      "detail": "200",
+      "pages": [
+        "windows.html"
+      ]
+    },
     "https://bing.gifposter.com/": {
       "status": "working",
       "detail": "200",
@@ -1267,18 +1267,11 @@
         "windows.html"
       ]
     },
-    "https://windows10spotlight.com/": {
+    "https://simpledesktops.com/": {
       "status": "working",
       "detail": "200",
       "pages": [
-        "windows.html"
-      ]
-    },
-    "https://fedoraproject.org/wiki/Wallpapers": {
-      "status": "working",
-      "detail": "206",
-      "pages": [
-        "linuxpart1contd.html"
+        "minimalist.html"
       ]
     },
     "https://rare-gallery.com/": {
@@ -1316,13 +1309,6 @@
         "linuxpart1contd.html"
       ]
     },
-    "https://en.opensuse.org/openSUSE:Wallpapers": {
-      "status": "uncertain",
-      "detail": "403",
-      "pages": [
-        "linuxpart2.html"
-      ]
-    },
     "https://wallpaperengine.space/": {
       "status": "uncertain",
       "detail": "429",
@@ -1342,6 +1328,20 @@
       "detail": "403",
       "pages": [
         "live.html"
+      ]
+    },
+    "https://hdqwalls.com/": {
+      "status": "uncertain",
+      "detail": "403",
+      "pages": [
+        "other.html"
+      ]
+    },
+    "https://www.wallpaperflare.com/": {
+      "status": "uncertain",
+      "detail": "403",
+      "pages": [
+        "other.html"
       ]
     },
     "https://coolwallpapers.me/": {
@@ -1365,9 +1365,9 @@
         "rec.html"
       ]
     },
-    "https://wallpapersden.com/": {
+    "https://wallpapercave.com": {
       "status": "uncertain",
-      "detail": "403",
+      "detail": "<urlopen error [Errno -2] Name or service not known>",
       "pages": [
         "rec.html"
       ]
@@ -1379,14 +1379,14 @@
         "reddit.html"
       ]
     },
-    "https://www.reddit.com/r/Amoledbackgrounds": {
+    "https://wallpapersden.com/": {
       "status": "uncertain",
       "detail": "403",
       "pages": [
-        "reddit.html"
+        "rec.html"
       ]
     },
-    "https://www.reddit.com/r/wallpapers": {
+    "https://www.reddit.com/r/Amoledbackgrounds": {
       "status": "uncertain",
       "detail": "403",
       "pages": [
@@ -1400,7 +1400,7 @@
         "reddit.html"
       ]
     },
-    "https://www.reddit.com/r/WallpaperDump": {
+    "https://www.reddit.com/r/wallpapers": {
       "status": "uncertain",
       "detail": "403",
       "pages": [
@@ -1421,7 +1421,7 @@
         "reddit.html"
       ]
     },
-    "https://www.reddit.com/r/iWallpaper/": {
+    "https://www.reddit.com/r/WallpaperDump": {
       "status": "uncertain",
       "detail": "403",
       "pages": [
@@ -1435,18 +1435,18 @@
         "reddit.html"
       ]
     },
-    "https://www.reddit.com/r/LivingBackgrounds/": {
+    "https://www.reddit.com/r/iWallpaper/": {
       "status": "uncertain",
       "detail": "403",
       "pages": [
         "reddit.html"
       ]
     },
-    "https://www.reddit.com/r/animewallpaper/": {
+    "https://www.reddit.com/r/LivingBackgrounds/": {
       "status": "uncertain",
       "detail": "403",
       "pages": [
-        "redditcontd.html"
+        "reddit.html"
       ]
     },
     "https://www.reddit.com/r/MultiWall": {
@@ -1456,13 +1456,6 @@
         "reddit.html"
       ]
     },
-    "https://www.reddit.com/r/AnimeWallpapersSFW/": {
-      "status": "uncertain",
-      "detail": "403",
-      "pages": [
-        "redditcontd.html"
-      ]
-    },
     "https://www.reddit.com/r/WidescreenWallpapers": {
       "status": "uncertain",
       "detail": "403",
@@ -1470,9 +1463,37 @@
         "redditcontd.html"
       ]
     },
+    "https://www.reddit.com/r/animewallpaper/": {
+      "status": "uncertain",
+      "detail": "403",
+      "pages": [
+        "redditcontd.html"
+      ]
+    },
+    "https://www.reddit.com/r/AnimeWallpapersSFW/": {
+      "status": "uncertain",
+      "detail": "403",
+      "pages": [
+        "redditcontd.html"
+      ]
+    },
+    "https://wallpapersbyrequest.blogspot.com/": {
+      "status": "uncertain",
+      "detail": "429",
+      "pages": [
+        "reddit.html"
+      ]
+    },
     "https://tineye.com": {
       "status": "uncertain",
       "detail": "403",
+      "pages": [
+        "reverse.html"
+      ]
+    },
+    "https://we-img-search.ordinall.me/": {
+      "status": "uncertain",
+      "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1081)>",
       "pages": [
         "reverse.html"
       ]
@@ -1489,27 +1510,6 @@
       "detail": "403",
       "pages": [
         "windows.html"
-      ]
-    },
-    "https://3dfiction.com/": {
-      "status": "uncertain",
-      "detail": "<urlopen error timed out>",
-      "pages": [
-        "livecontd.html"
-      ]
-    },
-    "https://www.solidbackgrounds.com": {
-      "status": "uncertain",
-      "detail": "<urlopen error timed out>",
-      "pages": [
-        "rec.html"
-      ]
-    },
-    "https://we-img-search.ordinall.me/": {
-      "status": "uncertain",
-      "detail": "<urlopen error timed out>",
-      "pages": [
-        "reverse.html"
       ]
     }
   }
