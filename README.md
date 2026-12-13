@@ -396,6 +396,7 @@ Links to check manually (automated checks can be blocked):
 - [WallpaperOk](https://wallpapersok.com/) - A lot of collections, Works better on chromium-browsers.
 - [WallpaperMax](https://wallpapersmax.com/) - For phone
 - [WallpaperBetter](https://www.wallpaperbetter.com) - Another one, Phone/Desktop, Mutli-Languages,
+- [DesignSttock](https://designsttock.com) – 600 free 4K wallpapers for phone and desktop (dark/AMOLED, anime, abstract), free for commercial use with no attribution
 
 <hr />
 
