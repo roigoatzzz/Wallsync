@@ -44,10 +44,10 @@ To refresh it immediately, open **Actions → Check WallSync links → Run workf
 <!-- link-status:start -->
 #### Latest check
 
-- Checked: `2026-12-15 09:30:29 UTC`
-- Working: **182**
+- Checked: `2026-12-17 22:00:09 UTC`
+- Working: **179**
 - Confirmed broken: **0**
-- Needs manual verification: **33**
+- Needs manual verification: **36**
 
 Links to check manually (automated checks can be blocked):
 - **CHECK** [https://alphacoders.com](https://alphacoders.com) — `403` — rec.html
@@ -67,6 +67,7 @@ Links to check manually (automated checks can be blocked):
 - **CHECK** [https://wallsflow.com/](https://wallsflow.com/) — `403` — live.html
 - **CHECK** [https://we-img-search.ordinall.me/](https://we-img-search.ordinall.me/) — `Timeout` — reverse.html
 - **CHECK** [https://windowswallpaper.miraheze.org/wiki/Main_Page](https://windowswallpaper.miraheze.org/wiki/Main_Page) — `403` — windows.html
+- **CHECK** [https://www.debugpoint.com/default-debian-wallpapers-gallery/](https://www.debugpoint.com/default-debian-wallpapers-gallery/) — `Network error` — linuxpart1.html
 - **CHECK** [https://www.deviantart.com/windowsaesthetics/gallery](https://www.deviantart.com/windowsaesthetics/gallery) — `403` — windows.html
 - **CHECK** [https://www.reddit.com/r/Amoledbackgrounds](https://www.reddit.com/r/Amoledbackgrounds) — `403` — reddit.html
 - **CHECK** [https://www.reddit.com/r/AnimeWallpapersSFW/](https://www.reddit.com/r/AnimeWallpapersSFW/) — `403` — redditcontd.html
@@ -83,6 +84,8 @@ Links to check manually (automated checks can be blocked):
 - **CHECK** [https://www.reddit.com/r/phonewallpapers/](https://www.reddit.com/r/phonewallpapers/) — `403` — reddit.html
 - **CHECK** [https://www.reddit.com/r/wallpaper](https://www.reddit.com/r/wallpaper) — `403` — reddit.html
 - **CHECK** [https://www.reddit.com/r/wallpapers](https://www.reddit.com/r/wallpapers) — `403` — reddit.html
+- **CHECK** [https://www.setaswall.com/](https://www.setaswall.com/) — `Timeout` — minimalist.html
+- **CHECK** [https://www.wallpaperflare.com/](https://www.wallpaperflare.com/) — `403` — other.html
 <!-- link-status:end -->
 
 <hr />
