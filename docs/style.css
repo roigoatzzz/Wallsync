@@ -208,23 +208,6 @@ html, body {
   color: rgba(255, 255, 255, 0.85);
 }
 
-.link-status-report {
-  width: 100%;
-  max-width: 900px;
-  margin: 0 auto 30px;
-  padding-left: 28px;
-  text-align: left;
-  overflow-wrap: anywhere;
-}
-
-.link-status-report li {
-  margin: 8px 0;
-}
-
-.link-status-report a {
-  font-size: inherit;
-}
-
 /* Search results styling */
 #search-results-container {
   width: 100%;

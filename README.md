@@ -49,43 +49,7 @@ To refresh it immediately, open **Actions → Check WallSync links → Run workf
 - Confirmed broken: **0**
 - Needs manual verification: **36**
 
-Links to check manually (automated checks can be blocked):
-- **CHECK** [https://alphacoders.com](https://alphacoders.com) — `403` — rec.html
-- **CHECK** [https://backiee.com/](https://backiee.com/) — `403` — other.html
-- **CHECK** [https://coolwallpapers.me/](https://coolwallpapers.me/) — `403` — othercontd.html
-- **CHECK** [https://en.opensuse.org/openSUSE:Wallpapers](https://en.opensuse.org/openSUSE:Wallpapers) — `403` — linuxpart2.html
-- **CHECK** [https://farbenfroh.io](https://farbenfroh.io) — `403` — converter.html
-- **CHECK** [https://gitlab.manjaro.org/artwork/wallpapers](https://gitlab.manjaro.org/artwork/wallpapers) — `502` — linuxpart1contd.html
-- **CHECK** [https://linktr.ee/svrbrndmg](https://linktr.ee/svrbrndmg) — `403` — credits.html
-- **CHECK** [https://mylivewallpapers.com/](https://mylivewallpapers.com/) — `307` — live.html
-- **CHECK** [https://rare-gallery.com/](https://rare-gallery.com/) — `403` — collections.html
-- **CHECK** [https://simpledesktops.com/](https://simpledesktops.com/) — `The read operation timed out` — minimalist.html
-- **CHECK** [https://tineye.com](https://tineye.com) — `403` — reverse.html
-- **CHECK** [https://wallpapercrafter.com/](https://wallpapercrafter.com/) — `403` — othercontd.html
-- **CHECK** [https://wallpaperengine.space/](https://wallpaperengine.space/) — `429` — live.html
-- **CHECK** [https://wallpapersden.com/](https://wallpapersden.com/) — `403` — rec.html
-- **CHECK** [https://wallsflow.com/](https://wallsflow.com/) — `403` — live.html
-- **CHECK** [https://we-img-search.ordinall.me/](https://we-img-search.ordinall.me/) — `Timeout` — reverse.html
-- **CHECK** [https://windowswallpaper.miraheze.org/wiki/Main_Page](https://windowswallpaper.miraheze.org/wiki/Main_Page) — `403` — windows.html
-- **CHECK** [https://www.debugpoint.com/default-debian-wallpapers-gallery/](https://www.debugpoint.com/default-debian-wallpapers-gallery/) — `Network error` — linuxpart1.html
-- **CHECK** [https://www.deviantart.com/windowsaesthetics/gallery](https://www.deviantart.com/windowsaesthetics/gallery) — `403` — windows.html
-- **CHECK** [https://www.reddit.com/r/Amoledbackgrounds](https://www.reddit.com/r/Amoledbackgrounds) — `403` — reddit.html
-- **CHECK** [https://www.reddit.com/r/AnimeWallpapersSFW/](https://www.reddit.com/r/AnimeWallpapersSFW/) — `403` — redditcontd.html
-- **CHECK** [https://www.reddit.com/r/LivingBackgrounds/](https://www.reddit.com/r/LivingBackgrounds/) — `403` — reddit.html
-- **CHECK** [https://www.reddit.com/r/MobileWallpaper/](https://www.reddit.com/r/MobileWallpaper/) — `403` — reddit.html
-- **CHECK** [https://www.reddit.com/r/MultiWall](https://www.reddit.com/r/MultiWall) — `403` — reddit.html
-- **CHECK** [https://www.reddit.com/r/WallSyncHub/](https://www.reddit.com/r/WallSyncHub/) — `403` — index.html
-- **CHECK** [https://www.reddit.com/r/WallpaperDump](https://www.reddit.com/r/WallpaperDump) — `403` — reddit.html
-- **CHECK** [https://www.reddit.com/r/WallpaperRequests/](https://www.reddit.com/r/WallpaperRequests/) — `403` — reddit.html
-- **CHECK** [https://www.reddit.com/r/WidescreenWallpapers](https://www.reddit.com/r/WidescreenWallpapers) — `403` — redditcontd.html
-- **CHECK** [https://www.reddit.com/r/animewallpaper/](https://www.reddit.com/r/animewallpaper/) — `403` — redditcontd.html
-- **CHECK** [https://www.reddit.com/r/iWallpaper/](https://www.reddit.com/r/iWallpaper/) — `403` — reddit.html
-- **CHECK** [https://www.reddit.com/r/iphonewallpapers/](https://www.reddit.com/r/iphonewallpapers/) — `403` — reddit.html
-- **CHECK** [https://www.reddit.com/r/phonewallpapers/](https://www.reddit.com/r/phonewallpapers/) — `403` — reddit.html
-- **CHECK** [https://www.reddit.com/r/wallpaper](https://www.reddit.com/r/wallpaper) — `403` — reddit.html
-- **CHECK** [https://www.reddit.com/r/wallpapers](https://www.reddit.com/r/wallpapers) — `403` — reddit.html
-- **CHECK** [https://www.setaswall.com/](https://www.setaswall.com/) — `Timeout` — minimalist.html
-- **CHECK** [https://www.wallpaperflare.com/](https://www.wallpaperflare.com/) — `403` — other.html
+Links that need attention are marked with ⚠ on the site. [Open the full status log](docs/link-status.json).
 <!-- link-status:end -->
 
 <hr />

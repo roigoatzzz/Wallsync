@@ -14,14 +14,14 @@
 <p class="header bold">Link Status</p>
 <p>Automated checks can be blocked by a site's security settings or temporary network problems. A warning means the checker could not confirm the link, not necessarily that the site is down.</p>
 <p id="status-summary" aria-live="polite">Loading link report...</p>
-<ul id="status-list" class="link-status-report"></ul>
+<p>Links needing attention are marked with ⚠ beside their names on the category pages.</p>
+<p><a href="link-status.json">Open the full status log (JSON)</a></p>
 <p><a href="index.html">↪ Go back to main page</a></p>
 </div>
 </div>
 <script>
 document.addEventListener('DOMContentLoaded', function() {
   const summary = document.getElementById('status-summary');
-  const list = document.getElementById('status-list');
 
   fetch('link-status.json')
     .then(response => {
@@ -36,40 +36,6 @@ document.addEventListener('DOMContentLoaded', function() {
       summary.textContent =
         `${counts.working || 0} working · ${counts.broken || 0} broken · ` +
         `${counts.uncertain || 0} need checking · Last check: ${checkedAt}`;
-
-      const flagged = Object.entries(report.links || {})
-        .filter(([, item]) => item.status === 'broken' || item.status === 'uncertain')
-        .sort(([, first], [, second]) =>
-          (first.status === 'broken' ? 0 : 1) - (second.status === 'broken' ? 0 : 1)
-        );
-
-      if (!flagged.length) {
-        const item = document.createElement('li');
-        item.textContent = 'No links currently need checking.';
-        list.append(item);
-        return;
-      }
-
-      flagged.forEach(([url, status]) => {
-        const item = document.createElement('li');
-        const link = document.createElement('a');
-        link.href = url;
-        link.textContent = url;
-        link.target = '_blank';
-        link.rel = 'noopener noreferrer';
-
-        const marker = document.createElement('span');
-        marker.className = `link-status ${status.status}`;
-        marker.textContent = status.status === 'broken' ? '!' : '⚠';
-        marker.setAttribute('aria-label', status.status === 'broken' ? 'Broken' : 'Needs checking');
-
-        const details = document.createElement('span');
-        const pages = Array.isArray(status.pages) ? status.pages.join(', ') : '';
-        details.textContent = ` ${status.status === 'broken' ? 'Broken' : 'Needs checking'} — ${status.detail || 'No response details'}${pages ? ` — ${pages}` : ''}`;
-
-        item.append(link, marker, details);
-        list.append(item);
-      });
     })
     .catch(error => {
       console.error('Could not load link report:', error);
