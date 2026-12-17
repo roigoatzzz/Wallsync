@@ -279,7 +279,7 @@ Links that need attention are marked with ⚠ on the site. [Open the full status
 - [Kurzegesagt](https://drive.google.com/drive/folders/1a4Hbz7Bn-ubmITJkqrwNTWW8zQNr1mwZ) - Unofficial
 - [RareGallery](https://rare-gallery.com/) - Offer for live, phone/desktop
 - [lwallpapers](https://wallpaper.castorisdead.xyz/) - Collection of 900 desktop wallpapers , preview+download
--[WallpapersXYZ](https://wallpaperxyz.com/) - Mutliples categories, good quality  
+- [WallpapersXYZ](https://wallpaperxyz.com/) - Mutliples categories, good quality  
 - [Wallpapers GitLab](https://gitlab.com/dwt1/wallpapers) - GitLab collection
 - [Mix](https://photos.app.goo.gl/h2eM1Bw1xGomqXmt9), [2](https://drive.google.com/drive/folders/0B-9Li62rpt59dXYtNmhVRFRnaXc?resourcekey=0-_YwGtwDOc3jMCaP5grgS9w&usp=drive_link) - Google Photos Collection  
 
