@@ -145,6 +145,7 @@ Links that need attention are marked with ⚠ on the site. [Open the full status
 - [TheOtaku](https://theotaku.com/wallpapers/) – Anime fanart, wallpapers, and profiles  
 - [HaoWallpaper](https://haowallpaper.com/) - Chinese wallpapers , Use Translation
 - [Studio Ghibli Official](https://www.ghibli.jp/info/013772) – Official wallpapers from Studio Ghibli , Use translation if needed
+- [Qiman Wallpaper](https://www.qimanbz.com/) – Chinese 4K/8K anime & game wallpapers (Genshin Impact, Wuthering Waves, Honkai: Star Rail), PC / tablet / phone PNG originals
 
 
 <hr />
