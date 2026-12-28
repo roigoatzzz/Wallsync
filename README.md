@@ -44,9 +44,9 @@ To refresh it immediately, open **Actions → Check WallSync links → Run workf
 <!-- link-status:start -->
 #### Latest check
 
-- Checked: `2026-12-21 20:48:48 UTC`
-- Working: **181**
-- Confirmed broken: **0**
+- Checked: `2026-12-28 21:59:06 UTC`
+- Working: **180**
+- Confirmed broken: **1**
 - Needs manual verification: **34**
 
 Links that need attention are marked with ⚠ on the site. [Open the full status log](docs/link-status.json).
